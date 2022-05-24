@@ -35,7 +35,7 @@ spec:
           valueFrom:
             fieldRef:
               fieldPath: metadata.name
-        image: index.docker.io/sourcegraph/precise-code-intel-worker:insiders@sha256:6b7b39d25c70d117eab1127dad75f8f5456b2800890a0fc57a8469375016f44e
+        image: index.docker.io/sourcegraph/precise-code-intel-worker:insiders@sha256:d7a02d224fcbe5351b193ddcff1b03654b8077cdb9878902acb5af3c737cc2f0
         terminationMessagePolicy: FallbackToLogsOnError
         livenessProbe:
           httpGet:

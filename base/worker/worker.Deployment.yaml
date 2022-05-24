@@ -33,7 +33,7 @@ spec:
           valueFrom:
             fieldRef:
               fieldPath: metadata.name
-        image: index.docker.io/sourcegraph/worker:insiders@sha256:1f191aef4d1f3b7e658cb30010d63fc8c30dfa78c15c4dc4298c64f9b54f57ec
+        image: index.docker.io/sourcegraph/worker:insiders@sha256:0806bd05c39e4883b023cb4973775e2c7a6e5f74fdcd035e59e70f12b34d0cd8
         terminationMessagePolicy: FallbackToLogsOnError
         livenessProbe:
           httpGet:

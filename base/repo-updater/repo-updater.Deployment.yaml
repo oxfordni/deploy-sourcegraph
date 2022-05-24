@@ -30,7 +30,7 @@ spec:
     spec:
       containers:
       - name: repo-updater
-        image: index.docker.io/sourcegraph/repo-updater:insiders@sha256:87db9fa870376765a0b924e5429e0bb31e3d00f5712e8efcb3347c6df16d9141
+        image: index.docker.io/sourcegraph/repo-updater:insiders@sha256:6882b6343a3330a88fcdbdfd2784cf7547eb735a984292d733d8ea794a9bbf43
         env:
         terminationMessagePolicy: FallbackToLogsOnError
         ports:
@@ -62,7 +62,7 @@ spec:
             cpu: "1"
             memory: 500Mi
       - name: jaeger-agent      
-        image: index.docker.io/sourcegraph/jaeger-agent:insiders@sha256:9a3d9c2879c5eca52ed40d293cd7275552d60aef34b01ef3857f1b7b5a202d4d
+        image: index.docker.io/sourcegraph/jaeger-agent:insiders@sha256:dcca51e993cfecde7762bb452cf2541f2c50401952b3aeea11f1f48785395c99
         env:
           - name: POD_NAME
             valueFrom:

@@ -26,7 +26,7 @@ spec:
       serviceAccountName: cadvisor
       containers:
       - name: cadvisor
-        image: index.docker.io/sourcegraph/cadvisor:insiders@sha256:40719749c29a4a83e2b24edfc3f621793e90a2b197cf6be9fb6c9220ce85d0af
+        image: index.docker.io/sourcegraph/cadvisor:insiders@sha256:5a9483ffafc359eb6542baa34948995721d102424f04ab3fc681f398d1658f5f
         args:
         # Kubernetes-specific flags below (other flags are baked into the Docker image)
         #

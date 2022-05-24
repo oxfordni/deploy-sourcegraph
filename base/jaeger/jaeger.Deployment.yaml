@@ -30,7 +30,7 @@ spec:
     spec:
         containers:
         - name: jaeger
-          image: index.docker.io/sourcegraph/jaeger-all-in-one:insiders@sha256:fc38b7c6ba30ce5ab22d01ec4f0b41d7fcda06d31377b66d7f426c3982388a0a
+          image: index.docker.io/sourcegraph/jaeger-all-in-one:insiders@sha256:ddb7bcf0893dca2758dfc051742ed0363412012f5569188653c522f6446410ff
           args: ["--memory.max-traces=20000"]
           ports:
             - containerPort: 5775

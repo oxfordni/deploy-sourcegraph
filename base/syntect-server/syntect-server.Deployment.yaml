@@ -29,7 +29,7 @@ spec:
       containers:
       - name: syntect-server
         env:
-        image: index.docker.io/sourcegraph/syntax-highlighter:insiders@sha256:e021bebd683262e80005fa3be5969b7e10756ea5dbdfb14603ead6f04ee15df1
+        image: index.docker.io/sourcegraph/syntax-highlighter:insiders@sha256:cfadd705ec2dd929ef8d7a2ddd9b07a6c27a2d3dc5c9fabf5006ab91ca3d9f13
         terminationMessagePolicy: FallbackToLogsOnError
         livenessProbe:
           httpGet:

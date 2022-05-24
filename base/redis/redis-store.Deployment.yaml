@@ -25,7 +25,7 @@ spec:
     spec:
       containers:
       - name: redis-store
-        image: index.docker.io/sourcegraph/redis-store:insiders@sha256:c19a6463bc9e166af0abb7c7aa3ee1c3194991dd1c59b347b17cfbbdf5a863a9
+        image: index.docker.io/sourcegraph/redis-store:insiders@sha256:7e4e47d734f0f2ef433635a031a2dcd88acc30fcdce841b30e8cca30c3185ec3
         terminationMessagePolicy: FallbackToLogsOnError
         livenessProbe:
           initialDelaySeconds: 30

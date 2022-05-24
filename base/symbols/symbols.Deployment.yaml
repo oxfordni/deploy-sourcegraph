@@ -42,7 +42,7 @@ spec:
               fieldPath: metadata.name
         - name: CACHE_DIR
           value: /mnt/cache/$(POD_NAME)
-        image: index.docker.io/sourcegraph/symbols:insiders@sha256:ce24b0d670eea2ca73593dd3894cdf6a7465fec04bd57c90d45e996ab42f7cd3
+        image: index.docker.io/sourcegraph/symbols:insiders@sha256:0923bc7c5f457d03c899d4f4d7f8f5674a13c82f045f6216f386ffd3727c90b6
         terminationMessagePolicy: FallbackToLogsOnError
         livenessProbe:
           httpGet:
@@ -76,7 +76,7 @@ spec:
         - mountPath: /mnt/cache
           name: cache-ssd
       - name: jaeger-agent
-        image: index.docker.io/sourcegraph/jaeger-agent:insiders@sha256:9a3d9c2879c5eca52ed40d293cd7275552d60aef34b01ef3857f1b7b5a202d4d
+        image: index.docker.io/sourcegraph/jaeger-agent:insiders@sha256:dcca51e993cfecde7762bb452cf2541f2c50401952b3aeea11f1f48785395c99
         env:
           - name: POD_NAME
             valueFrom:

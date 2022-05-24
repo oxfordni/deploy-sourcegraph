@@ -26,7 +26,7 @@ spec:
     spec:
       containers:
       - name: redis-cache
-        image: index.docker.io/sourcegraph/redis-cache:insiders@sha256:f74708587466b69d5a6eed889a9c37843731228dceee4a05a65ecef25967d4cd
+        image: index.docker.io/sourcegraph/redis-cache:insiders@sha256:7ccb9d1134e43e0189cb651b74085525df3eeec45f20ca401257816502f5ddaa
         terminationMessagePolicy: FallbackToLogsOnError
         livenessProbe:
           initialDelaySeconds: 30
